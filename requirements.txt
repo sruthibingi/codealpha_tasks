@@ -1,0 +1,40 @@
+# Email and MCP Client Dependencies
+
+# HTTP client for MCP server communication
+aiohttp>=3.8.0
+
+# Email sending (built-in, but listing for clarity)
+# smtplib - built-in
+# email - built-in
+
+# Type hints and async support (Python 3.7+)
+# asyncio - built-in
+# typing - built-in
+
+# JSON handling (built-in)
+# json - built-in
+
+# Path and OS utilities (built-in)
+# pathlib - built-in
+# os - built-in
+
+# Logging (built-in)
+# logging - built-in
+
+# SSL for secure connections (built-in)
+# ssl - built-in
+
+# Data classes (Python 3.7+)
+# dataclasses - built-in
+
+# Optional: For enhanced Gmail API support (OAuth2)
+google-auth>=2.0.0
+google-auth-oauthlib>=0.5.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.0.0
+
+# Optional: For better JSON handling
+ujson>=5.0.0
+
+# Optional: For environment variable management
+python-dotenv>=0.19.0
